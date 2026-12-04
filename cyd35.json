@@ -1,6 +1,6 @@
 {
-  "name": "CYD PhotoFrame 4.7 (3.5-inch, ST7796)",
-  "version": "4.7",
+  "name": "CYD PhotoFrame 4.7.1 (3.5-inch, ST7796)",
+  "version": "4.7.1",
   "builds": [
     {
       "chipFamily": "ESP32",
