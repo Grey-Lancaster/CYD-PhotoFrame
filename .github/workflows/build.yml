@@ -110,6 +110,14 @@ jobs:
             - **`*-update.bin`**: firmware only, for a frame that is already running: open
               `http://photoframe.local/update` and upload it. Keeps your WiFi login and settings.
 
+            ## What's new in 4.7.1
+
+            - **WiFi setup: pressing Back while connecting no longer leaves the network list stuck on
+              "Scan failed, retrying..."** (TouchWifiProvisioner 1.7.2). Back now cancels the join attempt, Rescan
+              works again, and repeated scan failures restart the WiFi radio. Every board.
+            - Updating from 4.7: upload the `*-update.bin` for your build on the frame's `/update` page. That keeps
+              your WiFi and settings.
+
             ## What's new in 4.7
 
             - **New board: the 4.0-inch CYD** (Freenove ESP32 Display 4.0", plain ESP32 with resistive touch; installer
